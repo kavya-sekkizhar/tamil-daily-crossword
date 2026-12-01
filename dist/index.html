@@ -1,0 +1,28 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="A fresh Tamil crossword with English clues, every day."><title>Tamil Daily Crossword</title><link rel="stylesheet" href="style.css?v=9"><script defer src="pictures.js?v=1"></script><script defer src="app.js?v=3"></script></head>
+<body><main><noscript><p>Turn on JavaScript to play the crossword.</p></noscript>
+<header><div class="logo ta" lang="ta">த</div><div><p class="over">DAILY WORD PLAY</p><h1>Tamil Daily Crossword</h1></div></header>
+<details id="howToPlay" class="how-to-play" open>
+<summary><span id="howToPlayTitle">How to Play</span></summary>
+<ol>
+<li>Pick an English clue.</li>
+<li>Fill the highlighted squares using the Tamil keyboard.</li>
+<li><strong>Press Submit after each answer.</strong> Correct answers turn green and count toward your progress.</li>
+</ol>
+<p>Tap a crossing square again to switch between Across and Down.</p>
+</details>
+<div class="top"><div class="date-line"><div id="date"></div><span class="puzzle-timing">New puzzle updated at midnight Pacific</span></div><span id="count" class="badge">Loading…</span></div>
+<div class="progress"><div class="meter" role="progressbar" aria-label="Answers solved" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0"><span></span></div><span id="percent">0% complete</span></div>
+<p class="sync" id="syncStatus" role="status">Loading today’s puzzle…</p>
+<div id="game" class="game" inert>
+<section class="play" aria-label="Play today's crossword">
+<div id="active" class="active"><strong id="activeTitle">Today’s puzzle</strong><span id="activeText">Loading the clues…</span></div>
+<div class="board-wrap"><div id="board" class="board" role="group" aria-label="Crossword grid"></div><div id="confetti" aria-hidden="true"></div></div>
+<div class="controls"><button type="button" id="submit" disabled>Submit</button><button type="button" id="hint" disabled>Letter hint</button><button type="button" id="picture" aria-expanded="false" aria-controls="picturePanel" disabled>Picture hint</button><button type="button" id="erase" disabled>Erase</button><button type="button" id="reset" disabled>Start over</button></div>
+<p id="status" class="status" aria-live="polite">One Tamil letter per square, including its vowel sign.</p>
+<figure id="picturePanel" class="picture-panel" hidden><img id="hintImage" width="220" height="132" decoding="async" alt=""></figure>
+<div class="keyboard"><div class="khead"><strong>Tamil keyboard</strong><button id="keyboardBack" class="keyboard-back" type="button" hidden>All letters</button></div><p id="keyHelp" class="key-help">Tap a consonant or Grantha letter to see its vowel and pulli forms.</p><div id="keys" aria-label="Tamil letter choices"></div></div>
+</section>
+<section class="clues" aria-label="English clues"><h2>Clues</h2><div class="lists" id="lists"></div></section>
+</div>
+<footer class="public-footer"><a href="/privacy.html">Privacy</a></footer>
+</main></body></html>
